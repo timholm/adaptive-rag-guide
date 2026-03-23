@@ -1,0 +1,12 @@
+# Adaptive RAG Guidance
+
+> Training-free adaptive guidance that dynamically calibrates trust in retrieved context for retrieval-augmented generation, based on signal-to-noise ratio of the distributional shift.
+
+## Docs
+
+- [README](README.md): Overview, install, usage, API reference
+- [SPEC](SPEC.md): Original requirements and design
+- [adaptive_rag_guide.py](adaptive_rag_guide.py): Core library — LanguageModel protocol, GuidanceConfig, SNR computation, adaptive guidance scale, guided generation loop, context ranking and filtering
+- [test_adaptive_rag_guide.py](test_adaptive_rag_guide.py): Test suite with mock language models, unit tests for all core functions, and end-to-end generation tests
+- [pyproject.toml](pyproject.toml): Project metadata and build configuration
+- [Makefile](Makefile): Build commands (test, lint)
